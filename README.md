@@ -1,6 +1,6 @@
 # BMW Used Car Price Predictor 
 
-A full-stack **Machine Learning** application that predicts the price of used BMW cars in India.
+A mini **Machine Learning** application that predicts the price of used BMW cars in India.
 
 Built as a complete production-style project with **ML + FastAPI + HTML/CSS/Streamlit + Render + Netlify**.
 
