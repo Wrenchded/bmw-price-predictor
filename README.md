@@ -7,7 +7,7 @@ Built as a complete production-style project with **ML + FastAPI + HTML/CSS/Stre
 Link : https://bmw-price-predictor.netlify.app/
 
 
-## ✨ Features
+## Features
 
 - **Accurate Price Prediction** using Random Forest (R² = 0.995)
 - **FastAPI Backend** with proper input validation and Swagger UI
@@ -16,7 +16,7 @@ Link : https://bmw-price-predictor.netlify.app/
 - **Ready for Production** – deployed on Render (Backend) and Netlify (Frontend)
 - Clean project structure following industry best practices
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer          | Technology                  |
 |----------------|-----------------------------|
